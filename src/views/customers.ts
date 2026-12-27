@@ -96,7 +96,7 @@ export const customersView: View = {
     const list = h("ul", { class: "record-list", "aria-label": "Saved customers" });
     const empty = h("p", { class: "note" }, "No customers saved yet.");
     const fields = partyFields(emptyParty());
-    const heading = h("h3", {}, "Add a customer");
+    const heading = h("h2", {}, "Add a customer");
     const status = statusArea();
     const saveButton = h("button", { type: "submit", class: "primary" }, "Save customer");
     const cancel = h("button", { type: "button" }, "Cancel");
@@ -198,7 +198,7 @@ export const customersView: View = {
     });
 
     reset();
-    container.append(form, h("h3", {}, "Saved customers"), empty, list);
+    container.append(form, h("h2", {}, "Saved customers"), empty, list);
     customersView.show = render;
   },
 };

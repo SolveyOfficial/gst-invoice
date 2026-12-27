@@ -47,7 +47,7 @@ export const itemsView: View = {
     };
     const list = h("ul", { class: "record-list", "aria-label": "Saved items" });
     const empty = h("p", { class: "note" }, "No items saved yet.");
-    const heading = h("h3", {}, "Add an item");
+    const heading = h("h2", {}, "Add an item");
     const status = statusArea();
     const saveButton = h("button", { type: "submit", class: "primary" }, "Save item");
     const cancel = h("button", { type: "button" }, "Cancel");
@@ -181,7 +181,7 @@ export const itemsView: View = {
     });
 
     reset();
-    container.append(form, h("h3", {}, "Saved items"), empty, list);
+    container.append(form, h("h2", {}, "Saved items"), empty, list);
     itemsView.show = render;
   },
 };
