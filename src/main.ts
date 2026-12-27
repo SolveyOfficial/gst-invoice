@@ -1,4 +1,5 @@
 import "./styles.css";
+import "./solvey.css";
 
 import { app, load } from "./app";
 import { dataList } from "./forms";
@@ -52,7 +53,13 @@ const show = () => {
     panel = h(
       "section",
       { class: "panel", "aria-labelledby": `${view.id}-heading` },
-      h("h2", { id: `${view.id}-heading` }, view.heading),
+      h(
+        "h1",
+        { id: `${view.id}-heading` },
+        h("span", {}, "GST invoice maker."),
+        " ",
+        h("b", {}, `${view.heading}.`),
+      ),
       h("p", { class: "panel__description" }, view.description),
       body,
     );

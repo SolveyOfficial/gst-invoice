@@ -90,7 +90,7 @@ export const isSaved = (invoice: Invoice) =>
 export const invoiceView: View = {
   id: "invoice",
   title: "New invoice",
-  heading: "Invoice",
+  heading: "New invoice",
   description:
     "Fill in the details and the tax is worked out for you. Check the preview, then save and download the PDF.",
   mount(container) {
@@ -712,7 +712,7 @@ export const invoiceView: View = {
       typeSelect.focus();
     });
 
-    const heading = h("h3", { class: "editor__heading" }, "New document");
+    const heading = h("h2", { class: "editor__heading" }, "New document");
     container.append(
       h(
         "p",
@@ -784,7 +784,7 @@ export const invoiceView: View = {
         h(
           "section",
           { class: "preview", "aria-labelledby": "preview-heading" },
-          h("h3", { id: "preview-heading" }, "Preview"),
+          h("h2", { id: "preview-heading" }, "Preview"),
           previewStatus,
           preview,
         ),

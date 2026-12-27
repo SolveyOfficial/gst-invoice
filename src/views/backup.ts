@@ -90,7 +90,7 @@ export const backupView: View = {
       h(
         "div",
         { class: "options" },
-        h("h3", {}, "Start again"),
+        h("h2", {}, "Start again"),
         h(
           "p",
           { class: "note" },
