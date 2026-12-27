@@ -213,12 +213,6 @@ main.wrap {
     background-color 0.15s;
 }
 
-.drop-zone:hover,
-.drop-zone.dragging {
-  border-color: var(--accent);
-  background: var(--surface-2);
-}
-
 .drop-zone__label {
   color: #fff;
   font-family: var(--heading-font);
@@ -787,8 +781,9 @@ button.danger:hover:not(:disabled) {
   border-left-color: #f5c46b;
 }
 
-.storage-warning {
-  margin-top: 16px;
+.notice.storage-warning {
+  margin: 16px auto 0;
+  padding-inline: 14px;
 }
 
 /* Invoice form */
@@ -810,7 +805,8 @@ button.danger:hover:not(:disabled) {
 }
 
 .line {
-  --line-columns: minmax(150px, 1fr) 84px 68px 76px 92px 62px 74px 62px 100px 36px;
+  --line-columns: minmax(9.4rem, 1fr) 5.25rem 4.25rem 4.75rem 7.2rem 3.9rem 4.65rem 3.9rem
+    7rem 2.75rem;
   display: grid;
   grid-template-columns: var(--line-columns);
   gap: 6px;
@@ -818,7 +814,7 @@ button.danger:hover:not(:disabled) {
 }
 
 .lines--untaxed .line {
-  --line-columns: minmax(150px, 1fr) 84px 68px 76px 92px 62px 100px 36px;
+  --line-columns: minmax(9.4rem, 1fr) 5.25rem 4.25rem 4.75rem 7.2rem 3.9rem 7rem 2.75rem;
 }
 
 .lines--untaxed .tax-only {
@@ -1099,7 +1095,10 @@ button.danger:hover:not(:disabled) {
   .summary dl {
     order: -1;
   }
+}
 
+/* The ten columns of a line need this much room */
+@media (max-width: 1080px) {
   .line--head {
     display: none;
   }
@@ -1152,7 +1151,9 @@ button.danger:hover:not(:disabled) {
   .line__amount {
     text-align: left;
   }
+}
 
+@media (max-width: 860px) {
   .table thead {
     display: none;
   }
