@@ -1097,8 +1097,8 @@ button.danger:hover:not(:disabled) {
   }
 }
 
-/* The ten columns of a line need this much room */
-@media (max-width: 1080px) {
+/* The ten columns of a line need this much room, 1080px at the usual font size */
+@media (max-width: 67.5em) {
   .line--head {
     display: none;
   }
